@@ -1,0 +1,33 @@
+# config.yaml
+
+output:
+  root_dir: ./output          # 出力ルートディレクトリ
+  log_file: ./logs/crawl.log  # ログファイルパス
+
+crawl:
+  wait_seconds: 1             # リクエスト間隔（秒）
+  timeout_seconds: 30         # ページ読み込みタイムアウト
+
+sites:
+  - name: adobe-LLMO
+    base_url: https://experienceleague.adobe.com
+    method: curl              # curl | headless
+    selectors:                # 抽出対象DOM（複数指定可）
+      - body > main > div:nth-child(1)
+    urls_from_html: input/adobe-llmo.html
+
+  - name: adobe-AJO
+    base_url: https://experienceleague.adobe.com
+    method: curl              # curl | headless
+    selectors:                # 抽出対象DOM（複数指定可）
+      - body > main > div:nth-child(1)
+    urls_from_html: input/adobe-ajo.html
+
+  - name: onetrust
+    base_url: https://my.onetrust.com
+    method: headless          # JS動的レンダリングが必要
+    selectors:
+      - div.colarrange
+    wait_for_selector: div.cMyOT_ArticlePage > div.publish-date > span
+#    urls_file: ./urls/spa-site.txt
+    urls_from_html: input/onetrust.html
