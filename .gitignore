@@ -16,7 +16,7 @@ lerna-debug.log*
 # Output
 output/
 input/
-urls/
+urls/   
 
 # Editor directories and files
 .idea/

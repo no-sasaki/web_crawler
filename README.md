@@ -110,7 +110,7 @@ Make sure you have Node.js and npm installed.
 
 1.  Clone the repo
     ```sh
-    git clone https://github.com/your_username/your_repository.git
+    git clone https://github.com/no-sasaki/web_crawler.git
     ```
 2.  Install NPM packages
     ```sh
@@ -236,9 +236,9 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@your_twitter](https://twitter.com/your_twitter) - email@example.com
+Nolimit - [@nolimit29](https://bsky.app/profile/nolimit29.bsky.social)
 
-Project Link: [https://github.com/your_username/your_repository](https://github.com/your_username/your_repository)
+Project Link: [https://github.com/no-sasaki/web_crawler](https://github.com/no-sasaki/web_crawler)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
